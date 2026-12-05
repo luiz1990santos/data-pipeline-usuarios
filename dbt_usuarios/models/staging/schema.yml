@@ -2,7 +2,12 @@ version: 2
 
 models:
   - name: stg_usuarios
-    description: "Dados de usuários preparados para análise."
+    description: >
+      Modelo de padronização dos dados de usuários
+      provenientes da Bronze no DuckDB.
+      Preserva as observações de múltiplas execuções,
+      incluindo registros com inconsistências,
+      para tratamento nas etapas posteriores.
     columns:
       # Declare as colunas e seus testes aqui
       - name: ID_USUARIO

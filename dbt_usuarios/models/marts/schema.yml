@@ -4,11 +4,16 @@ version: 2
 models:
   - name: dim_usuarios
     description: >
-      Dimensão analítica de usuários válidos.
-      Na amostra atual, representa uma linha por usuário,
+      Modelo analítico de usuários classificados
+      como OK na camada Intermediate.
+
+      O grain pretendido é uma linha por usuário,
       identificado por ID_USUARIO.
-      Ainda não possui regra para selecionar a versão mais
-      recente quando houver múltiplas execuções.
+
+      Atualmente, pode apresentar múltiplas
+      observações do mesmo usuário, pois ainda
+      não possui regra de seleção da versão
+      cadastral mais recente.
 
     columns:
       - name: ID_USUARIO

@@ -4,8 +4,11 @@ version: 2
 models:
   - name: int_usuarios_validos
     description: >
-      Modelo intermediário que seleciona registros válidos da Staging
-      e disponibiliza o nome completo dos usuários.
+      Modelo intermediário que seleciona registros
+      classificados como OK na Staging e disponibiliza
+      o nome completo dos usuários.
+      Mantém múltiplas observações do mesmo usuário
+      provenientes de diferentes execuções.
 
     columns:
       - name: ID_USUARIO

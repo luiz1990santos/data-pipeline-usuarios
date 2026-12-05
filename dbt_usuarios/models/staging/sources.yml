@@ -2,18 +2,24 @@ version: 2
 
 sources:
   - name: bronze
-    description: "Dados recebidos do pipeline Python."
+    description: >
+      Dados brutos de usuários carregados no DuckDB
+      a partir de arquivos CSV, contendo múltiplas
+      execuções e inconsistências intencionais
+      para testes de qualidade e transformação.
 
-    database: dev-smoke-512721-r5
-    schema: portfolio_ae
+    database: portfolio
+    schema: bronze
 
     tables:
-      - name: bronze_usuarios
-        description: "Dados da camada Bronze carregados manualmente no BigQuery."
+      - name: usuarios_raw_v2
+        description: >
+          Bronze com múltiplas execuções e
+          inconsistências intencionais para estudo.
 
         columns:
           - name: id
             description: "Identificador original do usuário."
 
           - name: run_id
-            description: "Identificador da execução do pipeline."      
+            description: "Identificador da execução do pipeline."

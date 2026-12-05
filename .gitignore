@@ -14,3 +14,9 @@ logs/
 # Credenciais e configuracoes locais
 profiles.yml
 .venv-dbt/
+# Ambiente virtual DuckDB
+.venv-duckdb/
+# Banco de dados DuckDB
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/

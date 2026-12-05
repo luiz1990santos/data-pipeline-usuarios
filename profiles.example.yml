@@ -1,0 +1,12 @@
+dbt_usuarios:
+  target: duckdb_dev
+
+  outputs:
+    duckdb_dev:
+      type: duckdb
+      path: "{{ env_var('DBT_DUCKDB_PATH') }}"
+      schema: portfolio_ae
+      threads: 4
+
+      settings:
+        TimeZone: 'UTC'
